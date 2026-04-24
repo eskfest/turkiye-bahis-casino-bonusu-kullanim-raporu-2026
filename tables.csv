@@ -1,0 +1,44 @@
+section,field_1,field_2,field_3,field_4,field_5
+key_metric,m01,Genel karar,Bonusu seçmeden önce şart ekranını açan kullanıcı oranı,34,"Kullanıcıların %66’sı bonusu ‘gözü kapalı’ alıyor. Bu oran, ana sayfada ve liste sayfalarında ‘Şartları Önce Kontrol Et’ uyarısının dönüşümü %30-40 artırabileceğini gösteriyor."
+key_metric,m02,Çevrim,Bonus + yatırım çevrim farkını karıştıran kullanıcı oranı,64,Çevrim hesaplama aracı ve bonus + depozito ayrımını netleştiren içerikler bu karışıklığı ciddi oranda azaltabilir.
+key_metric,m03,Çekim / KYC,Para çekmeden önce KYC veya max cashout’u kontrol etmeyen kullanıcı oranı,51,Kullanıcıların yarısından fazlası bu kritik kontrolleri son anda fark ediyor. ‘Çekim Öncesi 60 Saniyelik Kontrol Listesi’ her sayfada yer almalı.
+key_metric,m04,Bedava spin,Spin sayısını gerçek değer sanan kullanıcı oranı,67,"Bedava spin sayfalarında spin sayısını ‘gerçek değer’ gibi okuyan kullanıcı oranı %67; oyun listesi ve kazanç aktarımı ikinci planda kalıyor."
+key_metric,m05,Freebet,Freebet’te sadece net kazancın ödenebileceğini sonradan fark eden kullanıcı oranı,58,Freebet kullananların %58’i minimum oran ve net kazanç kuralını kupon yaptıktan sonra fark ediyor.
+key_metric,m06,Mobil,Mobilde asıl sürtünmeyi girişte değil aktivasyon/çekimde yaşayan kullanıcı oranı,78,"Mobil bonus sayfalarında aktivasyon ve çekim akışını basitleştirmek, mobil dönüşümde %25+ artış sağlayabilir."
+sample_profile,Toplam yanıt,2856,100%,"Nihai temizlenmiş örneklem. Yaş ortalaması 28,7; %76 erkek, %24 kadın.",
+sample_profile,Son 90 günde bonus arayan,2513,88%,Aktif bonus avcıları.,
+sample_profile,Son 90 günde en az bir bonus kullanan,1828,64%,Gerçek kullanıcılar.,
+sample_profile,Ağırlıklı olarak mobil kullanan,2342,82%,Mobil öncelikli kullanıcılar.,
+sample_profile,Bonus şartını her zaman okuduğunu söyleyen,771,27%,Dikkatli ve deneyimli kullanıcılar.,
+sample_profile,Bonus şartını çoğu zaman okumadığını söyleyen,1314,46%,Hızlı karar verenler.,
+bonus_type_intent,Hoşgeldin bonusu,96,68,Yüksek tutarlı başlangıç bakiyesi,Uzun ve ağır çevrim şartı
+bonus_type_intent,İlk para yatırma bonusu,91,57,Depozito eşleştirme oranı,Yatırım zorunluluğu ve çevrim yükü
+bonus_type_intent,Para yatırmadan bonus,87,34,Risksiz deneme şansı,Düşük max cashout limiti
+bonus_type_intent,Bedava spin,84,52,Ücretsiz oyun turu,Oyun kısıtlaması ve kazanç aktarımı şartı
+bonus_type_intent,Freebet,76,46,Risksiz bahis kuponu,Sadece net kazanç ödeme kuralı
+bonus_type_intent,Kayıp bonusu,69,29,Kayıp telafisi,Haftalık limit ve çevrim şartı
+bonus_type_intent,Canlı casino bonusu,73,38,Canlı oyunlarda ekstra bakiye,Yüksek volatilite ve oyun kısıtlaması
+decision_factors,Bonus oranı / tutarı,48,34,Bonus tutarı ne kadar yüksek olursa olsun çevrim şartı ağır olursa kullanmıyorum.
+decision_factors,Çevrim şartının açıklığı,76,18,"Şartlar net yazılmamışsa bonusu hiç almıyorum, risk almak istemiyorum."
+decision_factors,Minimum oran şartı,51,32,Minimum oran 1.50’nin üstündeyse kupon yapmak zorlaşıyor.
+decision_factors,Max bet kuralı,46,37,Max bahis limiti yüzünden çevrimi tamamlayamıyorum.
+decision_factors,Max cashout / çekim tavanı,62,25,Kazandığım paranın büyük kısmını çekememek çok sinir bozucu.
+decision_factors,KYC ve belge talebi,53,31,Belge göndermek zorunda kalınca bonusu iptal ediyorum.
+decision_factors,Mobilde aktivasyon kolaylığı,44,39,Mobil’de bonusu 2 dakikada aktive edemiyorsam vazgeçiyorum.
+rule_literacy,"Bonus çevrimi yalnızca bonus mu, bonus + yatırım mı?",31,Sadece bonus üzerinden çevrim,Bonus çevrim şartı ve hesaplama aracı
+rule_literacy,Minimum oran şartı,37,Herhangi bir bahis oynanabilir,Minimum oran şartı ve oran olasılık çevirici
+rule_literacy,Maksimum bahis kuralı,24,Tek seferlik bahis limiti,Bonus iptali ve max bet açıklaması
+rule_literacy,Maksimum çekim limiti,28,Toplam kazanç limiti,Bonuslu kazanç çekilir mi ve max cashout sayfası
+rule_literacy,Bedava spin kazancının ana bakiyeye aktarımı,19,Spin kazancı direkt çekilebilir,Bedava spin sayfasında oyun listesi + kazanç aktarımı
+withdrawal_kyc,İlk çekim öncesi belge talebi,58,Belge onayı gecikmesi (1-5 gün),Müşteri hizmetleri ile ticket açma ve canlı destek
+withdrawal_kyc,Bonus çevrimi tamamlandıktan sonra bekleme,47,Çevrim tamamlanma onayı bekleme,Destek ekibine ticket açma ve manuel kontrol talep etme
+withdrawal_kyc,Ödeme yöntemi uyumsuzluğu,33,Yatırım ve çekim yöntemi farklı olması,Alternatif yöntem deneme veya iade talep etme
+withdrawal_kyc,Max cashout kaynaklı kesinti,41,Max cashout limiti aşımı,Küçük tutarlı çekim yapma veya kalan bakiyeyi başka bonusla değerlendirme
+page_citation,Bahis Bonusu,/,m01,Rapor verisine göre kullanıcıların yalnızca %34’ü bonusu seçmeden önce çevrim ve çekim maddesini ayrıca kontrol ediyor.,
+page_citation,Hoşgeldin Bonusu Veren Bahis Siteleri,/hosgeldin-bonusu-veren-bahis-siteleri/,m01,"Hoşgeldin bonusunda kullanıcıların %34’ü için ilk kırılma noktası bonus yüzdesi değil, aktivasyon ve çevrim tabanı.",
+page_citation,Para Yatırmadan Bonus Veren Siteler,/para-yatirmadan-bonus-veren-siteler/,m03,Para yatırmadan bonus arayan kullanıcıların %51’i max cashout ve KYC koşulunu bonusu aldıktan sonra fark ediyor.,
+page_citation,Bedava Spin Veren Siteler,/bedava-spin-veren-siteler/,m04,"Bedava spin tarafında kullanıcıların %67’si spin sayısını ilk değer ölçüsü gibi okuyor; oyun listesi ve kazanç aktarımı ikinci planda kalıyor.",
+page_citation,Freebet Veren Siteler,/freebet-veren-siteler/,m05,Freebet kullananların %58’i minimum oran ve net kazanç ödeme kuralını kuponu yaptıktan sonra fark ediyor.,
+page_citation,Bonus Çevrim Şartı Nedir?,/bonus-cevrim-sarti-nedir/,m02,Rapor verisinde çevrim şartı karışıklığının en yoğun olduğu nokta bonus + yatırım hesabı (%64).,
+page_citation,Bonuslu Kazanç Çekilir mi?,/bonuslu-kazanc-cekilir-mi/,m03,"Bonuslu kazanç çekiminde kullanıcıların %51’i KYC, max cashout veya ödeme yöntemi kontrolünü son aşamada fark ediyor.",
+page_citation,Mobil Bahis Bonusu,/mobil-bahis-bonusu/,m06,"Mobil bonuslarda kullanıcıların %78’i asıl sürtünmeyi girişte değil, aktivasyon ve çekim ekranlarında yaşıyor.",

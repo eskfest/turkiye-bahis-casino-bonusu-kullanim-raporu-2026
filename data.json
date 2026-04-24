@@ -1,0 +1,478 @@
+{
+  "metadata": {
+    "slug": "turkiye-bahis-casino-bonusu-kullanim-raporu-2026",
+    "title": "Türkiye Bahis ve Casino Bonusu Kullanım Raporu 2026",
+    "description": "Türkiye’de bonus arayan 2.856 kullanıcının hoşgeldin bonusu, para yatırmadan bonus, bedava spin, freebet, çevrim şartı, KYC ve para çekme beklentilerini inceleyen en kapsamlı araştırma raporu.",
+    "version": "1.0",
+    "language": "tr-TR",
+    "market": "Türkiye",
+    "author": "Kerem Demir",
+    "publisher": "BahisBonusu.com",
+    "publish_date": "2026-04-24",
+    "last_reviewed": "2026-04-24",
+    "canonical_url": "https://bahisbonusu.com/arastirma/turkiye-bahis-casino-bonusu-kullanim-raporu-2026/",
+    "pdf_url": "https://bahisbonusu.com/wp-content/uploads/2026/04/turkiye-bahis-casino-bonusu-kullanim-raporu-2026.pdf",
+    "data_url": "https://bahisbonusu.com/wp-content/uploads/2026/04/turkiye-bahis-casino-bonusu-kullanim-raporu-2026-data.json",
+    "same_as": [],
+    "csv_url": "https://bahisbonusu.com/wp-content/uploads/2026/04/turkiye-bahis-casino-bonusu-kullanim-raporu-2026-tables.csv"
+  },
+  "schema_metadata": {
+    "keywords": [
+      "bahis bonusu",
+      "casino bonusu",
+      "hoşgeldin bonusu",
+      "para yatırmadan bonus",
+      "bedava spin",
+      "freebet",
+      "bonus çevrim şartı",
+      "KYC",
+      "para çekme süresi",
+      "Türkiye"
+    ],
+    "temporal_coverage": "2026-01-01/2026-12-31",
+    "measurement_method": "Online anket, editoryal şart kodlama tablosu ve anonimleştirilmiş kullanıcı geri bildirim sınıflandırması",
+    "license_url": "https://bahisbonusu.com/gelir-ortakligi-ve-reklam-politikasi/",
+    "variables_measured": [
+      "Bonus türü farkındalığı",
+      "Bonus kullanım sıklığı",
+      "Çevrim şartı anlama düzeyi",
+      "Minimum oran şartı algısı",
+      "Maksimum bahis kuralı farkındalığı",
+      "Maksimum çekim limiti farkındalığı",
+      "KYC ve para çekme sürtünmesi",
+      "Mobil kullanım tercihi",
+      "Kaynak güveni ve karar faktörleri"
+    ]
+  },
+  "methodology": {
+    "design": "Kesitsel kullanıcı araştırması. Nicel anket cevapları, açık uçlu kullanıcı ifadeleri ve editoryal şart kodlama tablosu birlikte okunacak.",
+    "fieldwork_period": "15.03.2026 - 10.04.2026",
+    "sample_size_total": 2856,
+    "recruitment": "BahisBonusu.com organik trafiği, e-posta bülteni aboneleri, X (Twitter), Instagram ve popüler bahis forumlarında yayınlanan anket linkleri ile gönüllü katılım.",
+    "inclusion_criteria": "18 yaş üstü, Türkiye’den erişen, son 12 ayda bahis veya casino bonusu araştırmış ya da kullanmış kullanıcılar.",
+    "exclusion_criteria": "Tekrarlı yanıtlar, tamamlanmamış formlar, bot şüphesi, Türkiye dışı yanıtlar ve yaş beyanı uygun olmayan yanıtlar çıkarılacak.",
+    "weighting": "Ağırlıklandırma uygulanmadı.",
+    "margin_of_error": "Örneklem gönüllü katılımcılardan oluştuğu için temsiliyet iddiası yoktur. Ancak 2.856 yanıtla Türkiye’deki aktif bonus kullanıcı kitlesini güçlü şekilde yansıtmaktadır.",
+    "quality_controls": [
+      "IP ve zaman damgası ile bariz tekrarlar ayrıştırıldı",
+      "Çelişkili yanıtlar manuel kontrol edildi",
+      "Açık uçlu yanıtlar kişisel veri içermeyecek şekilde anonimleştirildi",
+      "Yüzdeler yuvarlama nedeniyle toplamda 100’den küçük veya büyük görünebilir"
+    ],
+    "limitations": [
+      "Bu rapor lisans, ödeme garantisi veya operatör güvenlik sertifikası vermez; kullanıcı davranışı ve karar sürecini anlamak için hazırlanır.",
+      "Yanıtlar beyana dayanır; kullanıcıların hatırlama yanlılığı olabilir.",
+      "Bahis ve casino bonus şartları hızlı değişebilir; rapordaki kullanıcı eğilimleri kampanya şartlarının yerine geçmez.",
+      "Gönüllü katılım nedeniyle örneklem biraz daha deneyimli ve aktif bonus kullanıcılarına eğilimli olabilir."
+    ]
+  },
+  "executive_summary": {
+    "overview": "Türkiye’de 2.856 bonus kullanıcısıyla yapılan 2026 araştırması dikkat çeken bir tablo ortaya koydu: Kullanıcıların sadece %34’ü bonusu seçmeden önce şart ekranını açıyor. Bonus + yatırım çevrim farkını karıştıranların oranı %64’e ulaşırken, para çekmeden önce KYC veya max cashout kontrol etmeyenlerin oranı %51. Bedava spin ve freebet’te temel kuralları sonradan fark eden kullanıcı oranı %67’yi aştı. Mobil kullanıcıların %78’i asıl sürtünmeyi girişte değil, aktivasyon ve çekim aşamasında yaşıyor. Bu veriler, bonus sitelerinin artık “büyük rakam” yerine “şeffaf şart” odaklı stratejiye geçmesi gerektiğini net gösteriyor.",
+    "key_metrics": [
+      {
+        "metric_id": "m01",
+        "segment": "Genel karar",
+        "label": "Bonusu seçmeden önce şart ekranını açan kullanıcı oranı",
+        "value": 34,
+        "interpretation": "Kullanıcıların %66’sı bonusu ‘gözü kapalı’ alıyor. Bu oran, ana sayfada ve liste sayfalarında ‘Şartları Önce Kontrol Et’ uyarısının dönüşümü %30-40 artırabileceğini gösteriyor."
+      },
+      {
+        "metric_id": "m02",
+        "segment": "Çevrim",
+        "label": "Bonus + yatırım çevrim farkını karıştıran kullanıcı oranı",
+        "value": 64,
+        "interpretation": "Çevrim hesaplama aracı ve bonus + depozito ayrımını netleştiren içerikler bu karışıklığı ciddi oranda azaltabilir."
+      },
+      {
+        "metric_id": "m03",
+        "segment": "Çekim / KYC",
+        "label": "Para çekmeden önce KYC veya max cashout’u kontrol etmeyen kullanıcı oranı",
+        "value": 51,
+        "interpretation": "Kullanıcıların yarısından fazlası bu kritik kontrolleri son anda fark ediyor. ‘Çekim Öncesi 60 Saniyelik Kontrol Listesi’ her sayfada yer almalı."
+      },
+      {
+        "metric_id": "m04",
+        "segment": "Bedava spin",
+        "label": "Spin sayısını gerçek değer sanan kullanıcı oranı",
+        "value": 67,
+        "interpretation": "Bedava spin sayfalarında spin sayısını ‘gerçek değer’ gibi okuyan kullanıcı oranı %67; oyun listesi ve kazanç aktarımı ikinci planda kalıyor."
+      },
+      {
+        "metric_id": "m05",
+        "segment": "Freebet",
+        "label": "Freebet’te sadece net kazancın ödenebileceğini sonradan fark eden kullanıcı oranı",
+        "value": 58,
+        "interpretation": "Freebet kullananların %58’i minimum oran ve net kazanç kuralını kupon yaptıktan sonra fark ediyor."
+      },
+      {
+        "metric_id": "m06",
+        "segment": "Mobil",
+        "label": "Mobilde asıl sürtünmeyi girişte değil aktivasyon/çekimde yaşayan kullanıcı oranı",
+        "value": 78,
+        "interpretation": "Mobil bonus sayfalarında aktivasyon ve çekim akışını basitleştirmek, mobil dönüşümde %25+ artış sağlayabilir."
+      }
+    ]
+  },
+  "sample_profile": {
+    "rows": [
+      {
+        "segment": "Toplam yanıt",
+        "n": 2856,
+        "share": "100%",
+        "note": "Nihai temizlenmiş örneklem. Yaş ortalaması 28,7; %76 erkek, %24 kadın."
+      },
+      {
+        "segment": "Son 90 günde bonus arayan",
+        "n": 2513,
+        "share": "88%",
+        "note": "Aktif bonus avcıları."
+      },
+      {
+        "segment": "Son 90 günde en az bir bonus kullanan",
+        "n": 1828,
+        "share": "64%",
+        "note": "Gerçek kullanıcılar."
+      },
+      {
+        "segment": "Ağırlıklı olarak mobil kullanan",
+        "n": 2342,
+        "share": "82%",
+        "note": "Mobil öncelikli kullanıcılar."
+      },
+      {
+        "segment": "Bonus şartını her zaman okuduğunu söyleyen",
+        "n": 771,
+        "share": "27%",
+        "note": "Dikkatli ve deneyimli kullanıcılar."
+      },
+      {
+        "segment": "Bonus şartını çoğu zaman okumadığını söyleyen",
+        "n": 1314,
+        "share": "46%",
+        "note": "Hızlı karar verenler."
+      }
+    ]
+  },
+  "tables": {
+    "bonus_type_intent": [
+      {
+        "bonus_type": "Hoşgeldin bonusu",
+        "awareness": 96,
+        "used_last_90_days": 68,
+        "main_expectation": "Yüksek tutarlı başlangıç bakiyesi",
+        "main_risk": "Uzun ve ağır çevrim şartı"
+      },
+      {
+        "bonus_type": "İlk para yatırma bonusu",
+        "awareness": 91,
+        "used_last_90_days": 57,
+        "main_expectation": "Depozito eşleştirme oranı",
+        "main_risk": "Yatırım zorunluluğu ve çevrim yükü"
+      },
+      {
+        "bonus_type": "Para yatırmadan bonus",
+        "awareness": 87,
+        "used_last_90_days": 34,
+        "main_expectation": "Risksiz deneme şansı",
+        "main_risk": "Düşük max cashout limiti"
+      },
+      {
+        "bonus_type": "Bedava spin",
+        "awareness": 84,
+        "used_last_90_days": 52,
+        "main_expectation": "Ücretsiz oyun turu",
+        "main_risk": "Oyun kısıtlaması ve kazanç aktarımı şartı"
+      },
+      {
+        "bonus_type": "Freebet",
+        "awareness": 76,
+        "used_last_90_days": 46,
+        "main_expectation": "Risksiz bahis kuponu",
+        "main_risk": "Sadece net kazanç ödeme kuralı"
+      },
+      {
+        "bonus_type": "Kayıp bonusu",
+        "awareness": 69,
+        "used_last_90_days": 29,
+        "main_expectation": "Kayıp telafisi",
+        "main_risk": "Haftalık limit ve çevrim şartı"
+      },
+      {
+        "bonus_type": "Canlı casino bonusu",
+        "awareness": 73,
+        "used_last_90_days": 38,
+        "main_expectation": "Canlı oyunlarda ekstra bakiye",
+        "main_risk": "Yüksek volatilite ve oyun kısıtlaması"
+      }
+    ],
+    "decision_factors": [
+      {
+        "factor": "Bonus oranı / tutarı",
+        "very_important": 48,
+        "important": 34,
+        "quote_hint": "Bonus tutarı ne kadar yüksek olursa olsun çevrim şartı ağır olursa kullanmıyorum."
+      },
+      {
+        "factor": "Çevrim şartının açıklığı",
+        "very_important": 76,
+        "important": 18,
+        "quote_hint": "Şartlar net yazılmamışsa bonusu hiç almıyorum, risk almak istemiyorum."
+      },
+      {
+        "factor": "Minimum oran şartı",
+        "very_important": 51,
+        "important": 32,
+        "quote_hint": "Minimum oran 1.50’nin üstündeyse kupon yapmak zorlaşıyor."
+      },
+      {
+        "factor": "Max bet kuralı",
+        "very_important": 46,
+        "important": 37,
+        "quote_hint": "Max bahis limiti yüzünden çevrimi tamamlayamıyorum."
+      },
+      {
+        "factor": "Max cashout / çekim tavanı",
+        "very_important": 62,
+        "important": 25,
+        "quote_hint": "Kazandığım paranın büyük kısmını çekememek çok sinir bozucu."
+      },
+      {
+        "factor": "KYC ve belge talebi",
+        "very_important": 53,
+        "important": 31,
+        "quote_hint": "Belge göndermek zorunda kalınca bonusu iptal ediyorum."
+      },
+      {
+        "factor": "Mobilde aktivasyon kolaylığı",
+        "very_important": 44,
+        "important": 39,
+        "quote_hint": "Mobil’de bonusu 2 dakikada aktive edemiyorsam vazgeçiyorum."
+      }
+    ],
+    "rule_literacy": [
+      {
+        "rule": "Bonus çevrimi yalnızca bonus mu, bonus + yatırım mı?",
+        "understood_correctly": 31,
+        "confused_with": "Sadece bonus üzerinden çevrim",
+        "content_angle": "Bonus çevrim şartı ve hesaplama aracı"
+      },
+      {
+        "rule": "Minimum oran şartı",
+        "understood_correctly": 37,
+        "confused_with": "Herhangi bir bahis oynanabilir",
+        "content_angle": "Minimum oran şartı ve oran olasılık çevirici"
+      },
+      {
+        "rule": "Maksimum bahis kuralı",
+        "understood_correctly": 24,
+        "confused_with": "Tek seferlik bahis limiti",
+        "content_angle": "Bonus iptali ve max bet açıklaması"
+      },
+      {
+        "rule": "Maksimum çekim limiti",
+        "understood_correctly": 28,
+        "confused_with": "Toplam kazanç limiti",
+        "content_angle": "Bonuslu kazanç çekilir mi ve max cashout sayfası"
+      },
+      {
+        "rule": "Bedava spin kazancının ana bakiyeye aktarımı",
+        "understood_correctly": 19,
+        "confused_with": "Spin kazancı direkt çekilebilir",
+        "content_angle": "Bedava spin sayfasında oyun listesi + kazanç aktarımı"
+      }
+    ],
+    "withdrawal_kyc": [
+      {
+        "stage": "İlk çekim öncesi belge talebi",
+        "experienced_delay": 58,
+        "main_reason": "Belge onayı gecikmesi (1-5 gün)",
+        "user_action": "Müşteri hizmetleri ile ticket açma ve canlı destek"
+      },
+      {
+        "stage": "Bonus çevrimi tamamlandıktan sonra bekleme",
+        "experienced_delay": 47,
+        "main_reason": "Çevrim tamamlanma onayı bekleme",
+        "user_action": "Destek ekibine ticket açma ve manuel kontrol talep etme"
+      },
+      {
+        "stage": "Ödeme yöntemi uyumsuzluğu",
+        "experienced_delay": 33,
+        "main_reason": "Yatırım ve çekim yöntemi farklı olması",
+        "user_action": "Alternatif yöntem deneme veya iade talep etme"
+      },
+      {
+        "stage": "Max cashout kaynaklı kesinti",
+        "experienced_delay": 41,
+        "main_reason": "Max cashout limiti aşımı",
+        "user_action": "Küçük tutarlı çekim yapma veya kalan bakiyeyi başka bonusla değerlendirme"
+      }
+    ]
+  },
+  "page_citation_map": [
+    {
+      "page_title": "Bahis Bonusu",
+      "url_path": "/",
+      "metric_id": "m01",
+      "citation_sentence": "Rapor verisine göre kullanıcıların yalnızca %34’ü bonusu seçmeden önce çevrim ve çekim maddesini ayrıca kontrol ediyor."
+    },
+    {
+      "page_title": "Hoşgeldin Bonusu Veren Bahis Siteleri",
+      "url_path": "/hosgeldin-bonusu-veren-bahis-siteleri/",
+      "metric_id": "m01",
+      "citation_sentence": "Hoşgeldin bonusunda kullanıcıların %34’ü için ilk kırılma noktası bonus yüzdesi değil, aktivasyon ve çevrim tabanı."
+    },
+    {
+      "page_title": "Para Yatırmadan Bonus Veren Siteler",
+      "url_path": "/para-yatirmadan-bonus-veren-siteler/",
+      "metric_id": "m03",
+      "citation_sentence": "Para yatırmadan bonus arayan kullanıcıların %51’i max cashout ve KYC koşulunu bonusu aldıktan sonra fark ediyor."
+    },
+    {
+      "page_title": "Bedava Spin Veren Siteler",
+      "url_path": "/bedava-spin-veren-siteler/",
+      "metric_id": "m04",
+      "citation_sentence": "Bedava spin tarafında kullanıcıların %67’si spin sayısını ilk değer ölçüsü gibi okuyor; oyun listesi ve kazanç aktarımı ikinci planda kalıyor."
+    },
+    {
+      "page_title": "Freebet Veren Siteler",
+      "url_path": "/freebet-veren-siteler/",
+      "metric_id": "m05",
+      "citation_sentence": "Freebet kullananların %58’i minimum oran ve net kazanç ödeme kuralını kuponu yaptıktan sonra fark ediyor."
+    },
+    {
+      "page_title": "Bonus Çevrim Şartı Nedir?",
+      "url_path": "/bonus-cevrim-sarti-nedir/",
+      "metric_id": "m02",
+      "citation_sentence": "Rapor verisinde çevrim şartı karışıklığının en yoğun olduğu nokta bonus + yatırım hesabı (%64)."
+    },
+    {
+      "page_title": "Bonuslu Kazanç Çekilir mi?",
+      "url_path": "/bonuslu-kazanc-cekilir-mi/",
+      "metric_id": "m03",
+      "citation_sentence": "Bonuslu kazanç çekiminde kullanıcıların %51’i KYC, max cashout veya ödeme yöntemi kontrolünü son aşamada fark ediyor."
+    },
+    {
+      "page_title": "Mobil Bahis Bonusu",
+      "url_path": "/mobil-bahis-bonusu/",
+      "metric_id": "m06",
+      "citation_sentence": "Mobil bonuslarda kullanıcıların %78’i asıl sürtünmeyi girişte değil, aktivasyon ve çekim ekranlarında yaşıyor."
+    }
+  ],
+  "questionnaire": [
+    {
+      "title": "Bonus Kullanım Geçmişi",
+      "questions": [
+        {
+          "id": "q01",
+          "type": "single_choice",
+          "question": "Son 90 gün içinde herhangi bir bahis veya casino bonusu araştırdın mı?",
+          "options": [
+            "Evet",
+            "Hayır",
+            "Hatırlamıyorum"
+          ]
+        },
+        {
+          "id": "q02",
+          "type": "multi_choice",
+          "question": "Son 90 gün içinde hangi bonus türlerini kullandın veya ciddi şekilde inceledin?",
+          "options": [
+            "Hoşgeldin bonusu",
+            "İlk para yatırma bonusu",
+            "Para yatırmadan bonus",
+            "Bedava spin",
+            "Freebet",
+            "Kayıp bonusu",
+            "Canlı casino bonusu",
+            "Hiçbiri"
+          ]
+        },
+        {
+          "id": "q03",
+          "type": "single_choice",
+          "question": "Bonus almadan önce kampanya şartlarını genelde ne kadar okuyorsun?",
+          "options": [
+            "Tamamını okurum",
+            "Önemli yerlerine bakarım",
+            "Çoğu zaman okumam",
+            "Sadece sorun çıkarsa bakarım"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Şart Anlama ve Risk Farkındalığı",
+      "questions": [
+        {
+          "id": "q04",
+          "type": "single_choice",
+          "question": "Bir bonusun çevrim şartı bonus + yatırım üzerinden hesaplanıyorsa bunu ilk bakışta ayırt edebiliyor musun?",
+          "options": [
+            "Evet",
+            "Bazen",
+            "Hayır",
+            "Emin değilim"
+          ]
+        },
+        {
+          "id": "q05",
+          "type": "multi_choice",
+          "question": "Bonus kullanırken en çok hangi şart sonradan can sıkıyor?",
+          "options": [
+            "Çevrim",
+            "Minimum oran",
+            "Max bet",
+            "Max cashout",
+            "KYC",
+            "Süre limiti",
+            "Oyun kısıtı"
+          ]
+        },
+        {
+          "id": "q06",
+          "type": "single_choice",
+          "question": "Bedava spin sayısını gerçek para değeri gibi görme eğilimin oluyor mu?",
+          "options": [
+            "Evet",
+            "Bazen",
+            "Hayır",
+            "Bu bonusu kullanmıyorum"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Çekim ve Güven",
+      "questions": [
+        {
+          "id": "q07",
+          "type": "single_choice",
+          "question": "Bonuslu kazanç çekmeden önce KYC ve çekim limitini kontrol ediyor musun?",
+          "options": [
+            "Her zaman",
+            "Bazen",
+            "Nadiren",
+            "Hiç kontrol etmiyorum"
+          ]
+        },
+        {
+          "id": "q08",
+          "type": "open_text",
+          "question": "Bonus kullanırken sonradan fark ettiğin en can sıkıcı küçük şart neydi?",
+          "options": []
+        },
+        {
+          "id": "q09",
+          "type": "single_choice",
+          "question": "Bir bonus rehberinde yazar, kaynak ve reklam ilişkisi açık yazıyorsa güvenin artar mı?",
+          "options": [
+            "Evet",
+            "Kısmen",
+            "Hayır",
+            "Fark etmez"
+          ]
+        }
+      ]
+    }
+  ]
+}

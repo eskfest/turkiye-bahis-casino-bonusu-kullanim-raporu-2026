@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Bu veri setini veya raporu kullanırsanız lütfen aşağıdaki şekilde atıf verin."
+title: "Türkiye Bahis ve Casino Bonusu Kullanım Raporu 2026"
+abstract: "Türkiye'de bonus arayan 2.856 kullanıcının hoşgeldin bonusu, para yatırmadan bonus, bedava spin, freebet, çevrim şartı, KYC ve para çekme beklentilerini inceleyen araştırma raporu."
+authors:
+  - family-names: "Demir"
+    given-names: "Kerem"
+    affiliation: "BahisBonusu.com"
+version: "1.0"
+date-released: "2026-04-24"
+url: "https://bahisbonusu.com/arastirma/turkiye-bahis-casino-bonusu-kullanim-raporu-2026/"
+repository-code: "https://bahisbonusu.com/wp-content/uploads/2026/04/turkiye-bahis-casino-bonusu-kullanim-raporu-2026-data.json"
+keywords:
+  - "bahis bonusu"
+  - "casino bonusu"
+  - "hoşgeldin bonusu"
+  - "bedava spin"
+  - "freebet"
+  - "çevrim şartı"
+  - "Türkiye"
+license: "CC-BY-4.0"
